@@ -9,6 +9,7 @@ ASQA has released the second version of our Practice Guides to support provider 
 29 October 2026
 Tags
 Publications
+Standards for RTOs
 Provider
 ASQA
 ASQA’s Annual Report 2025-26 published
@@ -33,6 +34,7 @@ Public consultation now open for Quality Indicator surveys
 The Department of Employment and Workplace Relations (DEWR) has released draft Quality Indicator surveys for public consultation.
 12 October 2026
 Tags
+Data and reporting
 Provider
 Extension of the overseas student transfer restriction period to 12 months
 The Hon Julian Hill MP, Assistant Minister for International Education, has made a temporary change to Standard 7 of the National Code regarding the transfer restriction period for overseas students.
@@ -51,6 +53,7 @@ Education agent commission reporting
 The Department of Education (the Department) has announced the first education agent commissions data collection will open in the Provider Registration and International Student Management System (PRISMS) on 21 September 2026.
 21 September 2026
 Tags
+Data and reporting
 ESOS
 Provider
 Cancellation under ESOS Act of BSB80120 Graduate Diploma of Management (Learning)
@@ -105,7 +108,6 @@ CRICOS
 ESOS
 Fees and charges
 Provider
-Student
 ASQA
 ASQA’s revised Regulatory Assessment and Monitoring Approach now available
 ASQA’s revised Regulatory Assessment and Monitoring Approach explains how we undertake risk-based regulation to support quality outcomes for students and ensure the integrity of vocational education and training (VET).
