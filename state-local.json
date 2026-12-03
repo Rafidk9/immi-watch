@@ -3,66 +3,60 @@
     "parl-bills": {
       "url": "https://parlinfo.aph.gov.au/parlInfo/feeds/rss.w3p;adv=yes;orderBy=date-eFirst;page=0;query=Dataset%3Abillhome%20Date%3AthisYear;resCount=200",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "last_changed": "2026-11-26T09:40+11:00"
     },
     "npl": {
       "url": "https://www.dewr.gov.au/international-skills-engagement/national-planning-level",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00"
     },
     "min-education": {
       "url": "https://ministers.dewr.gov.au/releases.xml?minister=6525",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-02T17:40+11:00"
     },
     "dewr-news": {
       "url": "https://www.dewr.gov.au/rss/newsroom.xml",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-11-24T11:40+11:00"
     },
     "teqsa-news": {
       "url": "https://www.teqsa.gov.au/about-us/news-and-events/latest-news",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-11-27T13:04+11:00"
     },
     "asqa-news": {
       "url": "https://www.asqa.gov.au/news-events/news",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-03T11:40+11:00"
     },
     "jsa-news": {
       "url": "https://www.jobsandskills.gov.au/news_rss",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-11-30T13:40+11:00"
     },
     "edu-international": {
       "url": "https://www.education.gov.au/international-education",
       "fail_count": 0,
-      "last_checked": "2026-12-04T07:40+11:00",
+      "last_checked": "2026-12-04T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00"
     }
   },
-  "pending_digest": [
-    {
-      "when": "2026-12-03T11:40+11:00",
-      "md": "### ⚪ ASQA news index updated to include summary descriptions and tags on historical news listings.\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Summary snippets and tags (such as 'Extended transitions' and 'ASQA') were added under existing news titles on the ASQA news listing.\n- The updated entries cover past transition notices and updates published between 2014 and 2021.\n- No new policies, qualification transition extensions, or regulatory changes were announced.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261203-1140_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261203-1140_asqa-news.md"
-    }
-  ],
+  "pending_digest": [],
   "last_run": {
-    "at": "2026-12-04T07:40+11:00",
+    "at": "2026-12-04T08:40+11:00",
     "checked": 8,
     "baseline": 0,
     "changed": 0,
