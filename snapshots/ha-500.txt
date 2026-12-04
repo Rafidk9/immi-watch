@@ -43,21 +43,31 @@ How long you can stay
 This is a temporary visa to study up to 6 years. The type of course and its length will determine the length of stay
 Primary school children starting their enrolment in years 1-4 will generally only be granted a Student visa for a maximum period of 3 years.
 Cost
-The visa costs from AUD2,500.00 for the main applicant (concessions apply in limited circumstances).
+The visa's cost starts from AUD2,500.00 for the main applicant. Concessions apply in limited circumstances.
 There is also a charge for each family member who applies for the visa.
 If you meet an exemption to apply for a Student visa in Australia, an extra Onshore Application Charge may apply to you and any eligible family members in your application. This is a per-person charge, not a single charge per application. This new charge does not apply to Student visa applications lodged in Australia by:
-Pacific Island, Timor-Leste, and ASEAN citizens, or
-applicants who meet an exemption to apply in Australia and are seeking to study an ELICOS or Non-Award course.
+Pacific Island and ASEAN citizens
+applicants who meet an exemption to apply in Australia and are seeking to study an ELICOS or Non-Award course
+applicants who are not required to pay a visa application charge (see nil-VAC application charge).
 You might also have to pay other costs for:
 health checks
 police certificates
 biometrics.
-To work out what your visa will cost, use the Visa Pricing Estimator. The estimator does not take into account the other costs.
+To work out what your visa will cost, use the Visa Pricing Estimator. The estimator does not consider the other costs.
+Nil visa application charge
+The following Student visa applicants are not required to pay a visa application charge:
+Students awarded a scholarship funded by the Commonwealth Government of Australia
+Students and family members supported by the Department of Foreign Affairs and Trade
+Student and family members supported by the Department of Defence
+Secondary exchange students
+Students affected by education provider default and lodge a new Student visa application within 12 months of the provider default day
+Family members of students enrolled in a postgraduate research course.
+If you are not sure, you should not claim an exemption in ImmiAccount. We will not accept your application if you are not eligible. This may have consequences if you are in Australia. An invalid application outcome could affect your visa status and you may not be eligible if your visa has already expired to apply for a further visa.
 Cost concession
 A lower visa cost applies to eligible Pacific Island and Timor-Leste citizens and eligible ASEAN (Association of Southeast Asian Nations) citizens who lodge a valid Student visa application.
 We will charge eligible applicants the lower visa application cost during the application process in ImmiAccount. We will recognise eligible applicants by the valid passport from the specified countries used in the application when they apply.
 Family members are also eligible for the lower visa cost. We base this on the passport of the primary applicant (or visa holder who satisfies the primary visa criteria).
-Pacific Island and Timor-Leste citizen primary applicants must hold a valid passport issued by one of the following countries:
+Pacific Island citizen primary applicants must hold a valid passport issued by one of the following countries:
 Federated States of Micronesia
 Fiji
 Kiribati
@@ -83,7 +93,7 @@ Singapore
 Thailand
 Timor-Leste (note that the applicable cost for Timor-Leste citizens will be applied according to the cost for Pacific Island and Timor-Leste citizens rather than ASEAN citizens)
 Vietnam.
-A lower visa cost also applies to valid Student visa applications in the Independent ELICOS and Non-Awards Sector.
+A lower visa cost also applies to Student visa applications in the Independent ELICOS and Non-Awards Sector.
 Stay longer
 Further student visa
 From 2 October 2026, new rules apply to current Student visa holders who want to lodge another Student visa application while in Australia.
@@ -639,12 +649,11 @@ Students and family members supported by the Department of Foreign Affairs and T
 Student and family members supported by the Department of Defence
 Secondary exchange students
 Students affected by education provider default and lodge a new Student visa application within 12 months of the provider default day
-Family members of students enrolled in a postgraduate research course
-Students affected by COVID-19.
-If you are not sure, you should not claim exemption. We will not accept your application if you are not eligible and this may have consequences if you are in Australia. An invalid application outcome could affect your visa status and you may not be eligible if your visa has already expired to apply for a further visa.
+Family members of students enrolled in a postgraduate research course.
+If you are exempt from paying a VAC and you apply in Australia, you are also exempt from paying the new Onshore Application Charge.
+If you are not sure, you should not claim an exemption in ImmiAccount. We will not accept your application if you are not eligible. This may have consequences if you are in Australia. An invalid application outcome could affect your visa status and you may not be eligible if your visa has already expired to apply for a further visa.
 Note:
 You are not Commonwealth sponsored if you are sponsored by the government in your home country or your government has provided you with a loan. Most Commonwealth sponsored students are enrolled in post graduate research courses.
-If your education provider is still operating but was unable to deliver the course you were enrolled in, then you are not affected by education provider default.
 Overseas Student Health Cover
 You must include proof of paid adequate health insurance for the proposed duration of your visa see Student visa grant periods.
 Health insurance must be Overseas Student Health Cover (OSHC) covering everyone included in your application.
