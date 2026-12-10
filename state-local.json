@@ -3,54 +3,54 @@
     "parl-bills": {
       "url": "https://parlinfo.aph.gov.au/parlInfo/feeds/rss.w3p;adv=yes;orderBy=date-eFirst;page=0;query=Dataset%3Abillhome%20Date%3AthisYear;resCount=200",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "last_changed": "2026-11-26T09:40+11:00"
     },
     "npl": {
       "url": "https://www.dewr.gov.au/international-skills-engagement/national-planning-level",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00"
     },
     "min-education": {
       "url": "https://ministers.dewr.gov.au/releases.xml?minister=6525",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-02T17:40+11:00"
     },
     "dewr-news": {
       "url": "https://www.dewr.gov.au/rss/newsroom.xml",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-11-24T11:40+11:00"
     },
     "teqsa-news": {
       "url": "https://www.teqsa.gov.au/about-us/news-and-events/latest-news",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T13:40+11:00"
     },
     "asqa-news": {
       "url": "https://www.asqa.gov.au/news-events/news",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
-      "last_changed": "2026-12-09T14:40+11:00"
+      "last_changed": "2026-12-10T15:40+11:00"
     },
     "jsa-news": {
       "url": "https://www.jobsandskills.gov.au/news_rss",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T13:40+11:00"
     },
     "edu-international": {
       "url": "https://www.education.gov.au/international-education",
       "fail_count": 0,
-      "last_checked": "2026-12-10T14:40+11:00",
+      "last_checked": "2026-12-10T15:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T09:40+11:00"
     }
@@ -60,13 +60,18 @@
       "when": "2026-12-10T13:40+11:00",
       "md": "### ⚪ National Skills Taxonomy: Jobs and Skills Australia releases recording of webinar on connecting skills across education and occupations\n_Jobs and Skills Australia – news (occupation lists, shortages)_\n\n**What changed**\n- Jobs and Skills Australia published the recording for the third webinar in its six-weekly National Skills Taxonomy (NST) series on 10 December 2026.\n- Deputy Commissioner Megan Lilly introduced a 'skills ontology' concept designed to link skills with occupations, tasks, and learning opportunities.\n- Speakers from the Australian Industry Group and Universities Australia discussed using the taxonomy to recognise transferable skills, develop flexible training pathways, and assist employer workforce planning.\n- Stakeholders can subscribe to the NST newsletter by contacting NationalSkillsTaxonomy@jobsandskills.gov.au.\n\n**Who it affects:** No one – informational webinar for education, industry, and workforce stakeholders.\n\n**What to do:** Nothing – for information.\n\n[Official page](https://www.jobsandskills.gov.au/news/webinar-connecting-skills-across-education-and-occupation) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261210-1340_jsa-news.md) · severity: **low**",
       "record": "changes/2026-12/20261210-1340_jsa-news.md"
+    },
+    {
+      "when": "2026-12-10T15:40+11:00",
+      "md": "### ⚪ ASQA news archive updated with descriptive snippets and tags for historical 2019 and 2020 transition period notices\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Short descriptions and 'Extended transitions' tags were added to historical news listings from November 2019 to January 2020.\n- Affected archive entries include past transition extensions for CPP security qualifications, high-risk work units, SIS Outdoor Recreation, MEM05 qualifications, and other superseded training products.\n- No current transition periods, regulations, or active deadlines were changed.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261210-1540_asqa-news.md) · severity: **low**",
+      "record": "changes/2026-12/20261210-1540_asqa-news.md"
     }
   ],
   "last_run": {
-    "at": "2026-12-10T14:40+11:00",
+    "at": "2026-12-10T15:40+11:00",
     "checked": 8,
     "baseline": 0,
-    "changed": 0,
+    "changed": 1,
     "failed": 0,
     "skipped": 0
   }
