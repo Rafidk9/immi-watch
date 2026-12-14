@@ -3,54 +3,54 @@
     "parl-bills": {
       "url": "https://parlinfo.aph.gov.au/parlInfo/feeds/rss.w3p;adv=yes;orderBy=date-eFirst;page=0;query=Dataset%3Abillhome%20Date%3AthisYear;resCount=200",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "last_changed": "2026-11-26T09:40+11:00"
     },
     "npl": {
       "url": "https://www.dewr.gov.au/international-skills-engagement/national-planning-level",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00"
     },
     "min-education": {
       "url": "https://ministers.dewr.gov.au/releases.xml?minister=6525",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-02T17:40+11:00"
     },
     "dewr-news": {
       "url": "https://www.dewr.gov.au/rss/newsroom.xml",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-11-24T11:40+11:00"
     },
     "teqsa-news": {
       "url": "https://www.teqsa.gov.au/about-us/news-and-events/latest-news",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T13:40+11:00"
     },
     "asqa-news": {
       "url": "https://www.asqa.gov.au/news-events/news",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
-      "last_changed": "2026-12-14T11:40+11:00"
+      "last_changed": "2026-12-14T12:40+11:00"
     },
     "jsa-news": {
       "url": "https://www.jobsandskills.gov.au/news_rss",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T13:40+11:00"
     },
     "edu-international": {
       "url": "https://www.education.gov.au/international-education",
       "fail_count": 0,
-      "last_checked": "2026-12-14T11:40+11:00",
+      "last_checked": "2026-12-14T12:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T09:40+11:00"
     }
@@ -60,10 +60,15 @@
       "when": "2026-12-14T11:40+11:00",
       "md": "### ⚪ ASQA news archive updated with descriptive snippets and tags for historical 2019 and 2020 notices\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Short summary descriptions and topic tags (such as 'Extended transitions' and 'Provider') have been populated for archived news listings from 2019 and 2020.\n- The updated entries relate to historical transition period decisions from 2019 and 2020 that have already lapsed.\n- No new transition extensions, guidelines, or regulatory policies have been issued.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261214-1140_asqa-news.md) · severity: **low**",
       "record": "changes/2026-12/20261214-1140_asqa-news.md"
+    },
+    {
+      "when": "2026-12-14T12:40+11:00",
+      "md": "### ⚪ ASQA adds descriptive excerpts and tags to historical transition news items from 2015 to 2019\n_ASQA – news (VET regulator)_\n\n**What changed**\n- ASQA updated its news archive listings by adding short descriptions and 'Extended transitions' tags to historical announcements.\n- Updated items include older transition decisions from 2015–2019 for qualifications in water operations (NWP50715), baking (FBP30517, FBP30417, FBP30317), accounting (FNS50215, FNS60215), and nursing (HLT61107, HLT51612).\n- No new transition periods, deadlines, or regulatory policy changes have been introduced.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261214-1240_asqa-news.md) · severity: **low**",
+      "record": "changes/2026-12/20261214-1240_asqa-news.md"
     }
   ],
   "last_run": {
-    "at": "2026-12-14T11:40+11:00",
+    "at": "2026-12-14T12:40+11:00",
     "checked": 8,
     "baseline": 0,
     "changed": 1,
