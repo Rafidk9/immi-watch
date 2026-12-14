@@ -2010,7 +2010,10 @@ ASQA has approved an extended transition period for the training product NWP5071
 Tags
 Extended transitions
 ASQA to formalise '90-day period' for ESOS renewal applications
+Under ASQA’s established practice, providers registered by ASQA under the Education Services for Overseas Students (ESOS) Act 2000 must submit applications to renew their registration at least 90 days before their registration is due to expire.
 15 February 2019
+Tags
+Provider
 Change to application process for initial accreditation of VET courses
 14 February 2019
 Australian Government review of the VET sector—now open for submissions until 25 January 2019
@@ -2037,7 +2040,10 @@ ASQA has approved an extended transition period for the training products FBP305
 Tags
 Extended transitions
 Reminder—you must apply to renew registration at least 90 days before the end of your registration period
+Registered training organisations (RTOs) are required to meet the requirements of section 31 (1)(a) of the National Vocational Education and Training Regulator Act 2011 when applying to renew registration.
 25 October 2018
+Tags
+Provider
 Reminder—providers must view the correct documentation showing students have completed prerequisites
 24 October 2018
 ASQA spotlight—providers that have delivered no training in both 2016 and 2017
@@ -2086,7 +2092,10 @@ ASQA is increasing scrutiny on new applications for registration from 1 July 201
 Australian Training Awards 2018 now open
 18 April 2018
 04 April 2018
+Registered training organisations (RTOs) are required to meet the requirements of section 31 (1)(a) of the National Vocational Education and Training Regulator Act 2011 when applying to renew registration.
 27 March 2018
+Tags
+Provider
 26 March 2018
 Update to listing format for providers that withdraw registration on training.gov.au
 08 March 2018
@@ -2130,7 +2139,10 @@ Conditions placed on registration of Gurkhas Institute of Technology
 Survey result show continued satisfaction
 02 November 2017
 Changes to the transition period for maritime qualifications
+ASQA has approved an extended transition period for the training products MAR10413, MAR20313, MAR20413, MAR30913, MAR31013 and MAR30813.
 23 October 2017
+Tags
+Extended transitions
 Man fined for issuing fake qualifications
 05 October 2017
 ASQA welcomes Federal Court decision against GQA, Adam Wadi
@@ -2142,7 +2154,10 @@ Statement regarding Doxa International Pty Ltd (former RTO 1565, trading as Sout
 ASQA announces 2017-18 regulatory strategy
 22 August 2017
 Extended transition period: HLT41412 Certificate IV in Cast Technology
+ASQA has approved an extended transition period for the training product HLT41412 Certificate IV in Cast Technology.
 18 July 2017
+Tags
+Extended transitions
 A special message for Tasmanian RTOs from Skills Tasmania
 17 July 2017
 Updates to trainer and assessor credential requirements to come into effect from April 2019
@@ -2164,9 +2179,15 @@ ASQA takes action against Gurkhas Institute of Technology, The Australian Academ
 Important announcement for former students of Australian Careers Institute Pty Ltd and Nexus Institute Pty Ltd
 05 May 2017
 Extended transition period: ICP30715 Certificate III in Printing and Graphic Arts (Print Finishing)
+ASQA has approved an extended transition period for the training product ICP30715 Certificate III in Printing and Graphic Arts (Print Finishing).
 29 April 2017
+Tags
+Extended transitions
 Extended transition period: TAE10 Skill Sets
+ASQA has approved an extended transition period for all skill sets from the TAE10 Training Package.
 28 April 2017
+Tags
+Extended transitions
 Australian Training Awards 2017 now open
 25 April 2017
 20 April 2017
@@ -2272,7 +2293,10 @@ Newly endorsed Certificate IV in Training and Assessment
 ASQA to establish an Audit, Accredited Course Evaluation, Investigation and Related Services Panel
 23 March 2016
 Extension of transition period for training products endorsed between September 2015 to March 2016
+As a result of the transition to the Standards for Training Packages there is a temporary surge in the number of revised training products endorsed by the Australian Industry and Skills Committee (AISC).
 18 March 2016
+Tags
+Provider
 Statement regarding regulation of training providers approved for the VET FEE-HELP scheme
 01 March 2016
 New Minister for Vocational Education and Skills
@@ -2314,7 +2338,10 @@ ASQA welcomes ACCC action against training provider
 Release of findings from VET FEE-HELP audit project
 20 October 2015
 CHC Training Package Revisions—transition arrangements
+RTOs delivering qualifications from the CHC Training Package will have noted that a revised version (version 2.0) of the package was released on 6 August 2015. A number of qualifications have been revised, along with units of competency and skills sets.
 29 September 2015
+Tags
+Provider
 Compliance with training standards increasing
 02 September 2015
 Listing skill sets on training.gov.au will soon be an option
@@ -2333,11 +2360,18 @@ Australia and China strengthen quality assurance of training
 Statement regarding regulation of the training sector
 05 June 2015
 Maximum VET registration period increased to seven years
+An increased maximum registration period—which was previously set at five years—was one of a number of changes made recently to the National Vocational Education and Training Regulator Act.
 26 May 2015
+Tags
+Provider
+ASQA
 Assessment tools guide
 04 May 2015
 Transition arrangements for VRQA RTOs transferring to ASQA
+On 26 September 2014, the Council of Australian Governments (COAG) Industry and Skills Council agreed to the new regulatory standards for training providers—the Standards for Registered Training Organisations 2015 (“Standards for RTOs 2015”).
 16 April 2015
+Tags
+Provider
 General direction—Learner transition
 Following the full implementation of the Standards for RTOs 2015 on 1 April, ASQA has issued the General direction—Learner transition, which replaces the former General direction—transition and teach-out.
 02 April 2015
