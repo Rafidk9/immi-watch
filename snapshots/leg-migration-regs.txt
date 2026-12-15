@@ -13,11 +13,11 @@ Migration Act 1958
 Latest version
 View as made version
 Order print copy
-F2026C01333 C29505 December 2026
+F2026C01333 C29505 December 2026 - 15 December 2026
 This instrument was backcaptured in accordance with Section 36 of the Legislative Instruments Act 2003
 All versions
 Show known future amendments
-330 total
+331 total
 Page size
 Compilation date
 Filter by compilation date
@@ -32,7 +32,9 @@ Filter by ID
 DL
 Notes
 Includes amendments
-05 Dec 2026
+16 Dec 2026
+sch 1 (items 1-21, 31)
+05 Dec 2026 - 15 Dec 2026
 C295
 F2026C01333
 sch 1 (items 1-4)
@@ -73,11 +75,7 @@ sch 2 (items 1-6), sch 3 (items 1-65)
 C287
 F2026C00497
 sch 1 (items 1-5)
-20 May 2026 - 31 May 2026
-C286A
-F2026C00755
-sch 1 (items 1, 2)
-330 total
+331 total
 Page size
 As made
 1 total
