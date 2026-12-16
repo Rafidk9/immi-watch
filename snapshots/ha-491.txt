@@ -102,12 +102,12 @@ The time you spend outside Australia does not extend the visa.
 Visa label
 We will digitally link your visa to your passport. You will not get a label in your passport.
 Be invited to apply
-You can only apply for this visa if we invite you to.
-Submit an expression of interest (EOI) in SkillSelect to let us know you would like to apply for the visa.
+You can only apply for this visa if we invite you to. See before you apply.
+Submit an expression of interest (EOI) in SkillSelect, accessed through ImmiAccount to let us know you would like to apply for the visa.
 Indicate if an eligible relative is going to sponsor you for this visa or if you want a state or territory government agency to nominate you.
 Be nominated or sponsored
 You must be either nominated by an Australian state or territory government agency or indicate that you will be sponsored by an eligible relative. See below for more information.
-Submit an expression of interest (EOI) for the visa to get an estimate of your points score.
+Submit a completed expression of interest (EOI) in Skillselect, accessed through ImmiAccount.
 If you score enough points, state and territory government agencies can see your EOI and might nominate you for the visa.
 If you indicate in your EOI that you will be sponsored by an eligible relative the Department may invite you to apply for a visa in an invitation round.
 Nomination by an Australian state or territory government agency
@@ -176,7 +176,7 @@ If you are 18 years of age or older, you must:
 have read, or had explained to you, the Life in Australia and
 confirm you will respect the Australian way of life and obey Australian laws when you sign an Australian Values Statement
 Before you apply
-You must submit an expression of interest (EOI) through SkillSelect to let us know you want to apply for this visa.
+To let us know you want to apply for this visa you must submit an expression of interest (EOI) through SkillSelect accessed in ImmiAccount.
 New step description
 Help with your EOI
 If you need help with your EOI you can use a registered migration agent or legal practitioner. For information on how to find someone to help you see Who can help you with your application.
@@ -208,7 +208,7 @@ Check that you meet all other eligibility criteria for the visa.
 If we invite you to apply for the visa, you will have to prove the claims you make in your EOI. You will also need to show you meet the other eligibility criteria.
 See what documents you will need to prove your claims before you submit your EOI in the Gather documents section.
 Step 1.2 – Submit an EOI
-Submit your EOI via SkillSelect. You can submit it from within or outside Australia.
+Submit your EOI via SkillSelect, accessed in ImmiAccount. You can submit it from within or outside Australia.
 Your EOI is not a visa application. There is no fee for submitting an EOI.
 Select the Skilled Work Regional (Provisional) visa (subclass 491) Invited pathway.
 You will receive an email confirming your EOI has been submitted.
@@ -233,7 +233,7 @@ you want to apply for a different skilled visa
 your circumstances change - for example, if you change your occupation or your family structure changes
 you could score more points - for example, you have completed a higher qualification or gained new work experience
 your employment circumstances change and you are no longer working at least 20 hours per week in your nominated occupation
-You must be able to meet the points score on your invitation letter if we invite you to apply.
+You must be able to meet the points score in your invitation letter if we invite you to apply.
 SkillSelect will update your indicative points score when you make changes to your EOI. You can change your EOI at any time before we invite you to apply for a visa.
 Step 1.4 – Receive an invitation to apply for visa
 We allocate places for the skilled migration program to meet the Australian Government’s migration planning levels.
@@ -432,9 +432,9 @@ New step description
 Provide accurate information
 Provide accurate information. See what happens if you can't prove your identity or do not provide true information.
 Apply for this visa online in ImmiAccount
-Log into your SkillSelect account. In SkillSelect, click on the 'Apply for visa' button. This will take you to our online system, ImmiAccount.
-Log in or create an ImmiAccount. Your ImmiAccount login and password will not be the same as your SkillSelect login and password.
-Attach your documents
+Log into or create an ImmiAccount.
+Access Skillselect through ImmiAccount and follow the prompts to apply after you receive an invitation. Your ImmiAccount login and password will not be the same as your SkillSelect login and password.
+Attach your documents.
 Pay the first visa application charge. We will not process your application until you pay this first instalment of the visa application charge.
 Note your transaction reference number (TRN).
 Each family member must have their application charge paid and documents attached to their application.
@@ -497,11 +497,11 @@ You can be in or outside Australia when we decide your visa application but not 
 If we grant your visa, we will tell you:
 your visa grant number
 the date your visa starts
-your visa conditions, if applicable
+your visa conditions, if applicable.
 Keep a copy of the decision.
 If we refuse your visa, we will tell you:
 why we refused the visa
-whether you have a right to a review of the decision
+whether you have a right to a review of the decision.
 We will not refund the application charge if we refuse your application.
 New step description
 Coming to Australia

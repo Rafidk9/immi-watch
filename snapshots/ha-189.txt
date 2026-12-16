@@ -99,7 +99,7 @@ Skilled Employer Sponsored Regional (Provisional) (subclass 494)
 You must have held that visa for at least 3 years at the time you apply.
 Be invited to apply
 You can only apply for this visa if we invite you to. See before you apply.
-Submit an expression of interest (EOI) to let us know you would like to apply for the visa.
+Submit an expression of interest (EOI) in Skillselect, accessed through ImmiAccount to let us know you would like to apply for the visa.
 After you have submitted an EOI, you will be ranked against other intending applicants and might be invited to apply for the visa.
 Invitations are issued regularly through SkillSelect.
 Have a suitable skills assessment
@@ -145,7 +145,7 @@ In some circumstances you may still apply for a permanent visa if you have had a
 If applying for a visa from outside Australia see Can I go to Australia.
 If you want immigration assistance, see Who can help with your visa application.
 Before you apply
-You must submit an expression of interest (EOI) through SkillSelect to let us know you want to apply for this visa.
+To let us know you want to apply for this visa you must submit an expression of interest (EOI) through SkillSelect accessed in ImmiAccount.
 New step description
 Organise health exams
 We prefer that you have any health checks before you apply for the visa.
@@ -178,7 +178,7 @@ Check that you meet all other eligibility criteria for the visa.
 If we invite you to apply for the visa, you will have to prove the claims you make in your EOI. You will also need to show you meet the other eligibility criteria.
 See what documents you will need to prove your claims before you submit your EOI in the Gather documents section.
 Step 1.2 - Submit an EOI
-Submit your EOI through SkillSelect. You can submit it from within or outside Australia.
+Submit your EOI through SkillSelect accessed in ImmiAccount. You can submit it from within or outside Australia.
 Your EOI is not a visa application. There is no fee for submitting an EOI.
 Select the Skilled Independent visa (subclass 189).
 You will receive an email confirming your EOI has been submitted.
@@ -219,7 +219,7 @@ a legal practitioner, or
 an exempt person.
 You can appoint anyone to receive documents on your behalf relating to your visa matter.
 Gather your documents
-You will need to provide documents to support the claims you make in your EOI and show you meet the other eligibility criteria
+You will need to provide documents to support the claims you make in your EOI and show you meet the other eligibility criteria.
 New step description
 Provide accurate information
 Provide accurate information. See what happens you can't prove your identity or do not provide true information.
@@ -384,10 +384,10 @@ New step description
 Provide accurate information
 Provide accurate information. See what may happen if you can't prove your identity or don't provide true information.
 Apply for the visa online in ImmiAccount
-Log into your SkillSelect account. In SkillSelect, click on the 'Apply for visa' button. This will take you to our online system, ImmiAccount.
-Log in or create an ImmiAccount. Your ImmiAccount login and password will not be the same as your SkillSelect login and password.
-Attach your documents
-Pay the application charge. We will not process your application until you pay the charge.
+Log into or create an ImmiAccount.
+Access Skillselect through ImmiAccount and follow the prompts to apply after you receive an invitation. Your ImmiAccount login and password will not be the same as your SkillSelect login and password.
+Attach your documents.
+Pay the first visa application charge. We will not process your application until you pay this first instalment of the visa application charge.
 Note your transaction reference number (TRN).
 After you apply
 We will let you know when we have received your application.
@@ -446,11 +446,11 @@ You can be in or outside Australia when we decide your visa application but not 
 If we grant your visa, we will tell you:
 your visa grant number
 the date your visa starts
-your visa conditions, if applicable
+your visa conditions, if applicable.
 Keep a copy of the decision.
 If we refuse your visa, we will tell you:
 why we refused the visa
-whether you have a right to a review of the decision
+whether you have a right to a review of the decision.
 We will not refund the application charge if we refuse your application.
 New step description
 Coming to Australia
