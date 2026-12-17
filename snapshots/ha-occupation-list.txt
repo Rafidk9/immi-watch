@@ -858,7 +858,7 @@ Assessing authority
 Legal admissions authority of a state or territory
 New South Wales
 Email:
-ag_lpab@agd.nsw.gov.au
+lpab@justice.nsw.gov.au
 Queensland
 Email: admissions@qls.com.au
 South Australia
@@ -9405,7 +9405,7 @@ Assessing authority
 Legal admissions authority of a state or territory
 New South Wales
 Email:
-ag_lpab@agd.nsw.gov.au
+lpab@justice.nsw.gov.au
 Queensland
 Email: admissions@qls.com.au
 South Australia
