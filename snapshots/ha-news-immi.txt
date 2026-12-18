@@ -1,3 +1,4 @@
+2026-12-18 | Immigration and citizenship | New Ministerial Directions for Family Visa Processing Priorities | https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Dec/new-ministerial-directions-for-family-visa-processing-priorities.aspx
 2026-12-15 | Immigration and citizenship | New skilled visa points test: What you need to know | https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx
 2026-11-23 | Notifications | Systems maintenance 27 November – 28 November 2026 | https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/systems-maintenance-27112026.aspx
 2026-11-18 | Immigration and citizenship | Australian Immi App now available in 52 countries | https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/australian-immi-app-now-available-in-52-countries.aspx
@@ -37,4 +38,3 @@
 2025-06-18 | Immigration and citizenship | Multi-factor Authentication (MFA) is now live on ImmiAccount | https://www.homeaffairs.gov.au/News-subsite/Pages/2025-Jun/multi-factor-authentication-mfa-for-immiaccount-is-here.aspx
 2025-05-28 | Immigration and citizenship | Strengthening ImmiAccount security through Multi-factor Authentication (MFA) | https://www.homeaffairs.gov.au/News-subsite/Pages/2025-May/strengthening-cyber-security-through-multi-factor-authentication-mfa-for-immiaccount.aspx
 2025-05-02 | Immigration and citizenship | People selected in PEV ballots must apply for visa soon | https://www.homeaffairs.gov.au/News-subsite/Pages/2025-May/people-selected-in-pev-ballots-must-apply-for-visa-soon.aspx
-2025-04-24 | Immigration and citizenship | Update to ImmiAccount — new online services for paper-based Parent visa applications | https://www.homeaffairs.gov.au/News-subsite/Pages/2025-Apr/update-to-immiaccount--new-online-services-for-paper-based-parent-visa-applications.aspx
