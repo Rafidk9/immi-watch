@@ -278,7 +278,7 @@ eligible for visa subclass 190.
 View eligible occupations
 2. Skills assessment
 Your skills assessment must match the occupation you nominate in your EOI and the occupation you are nominating to apply for WA State nomination.
-If you are applying for a specialisation under the occupation 233999 Engineering Professionals nec, your nominated specialisation must be stated on your skills assessment.
+If you are applying for a listed specialisation under the occupation 233999 Engineering Professionals nec, you can provide a Skills Assessment for the occupation 23399 Engineering Professional, or with your nominated specialisation included.
 A provisional skills assessment issued for a subclass 485 visa application cannot be considered.
 3. Department of Home Affairs requirements
 You must meet Home Affairs' requirements for your intended visa subclass, being:
@@ -351,6 +351,7 @@ British National (Overseas) passports are not acceptable as evidence of competen
 A contract of employment is not required for applicants invited with a building and construction occupation in WASMOL Schedule 3.
 For other occupations on WASMOL Schedule 3 you must have a contract of employment in your nominated (or closely related) occupation for full-time employment in Western Australia, for at least six months from the date of your application for State nomination.
 Full-time employment is defined as an average of at least 35 hours work per week. You can provide two part-time contracts to meet this requirement. Casual contracts do not meet this requirement.
+If you are applying for a listed specialisation under the occupation 233999 Engineering Professionals nec, your nominated specialisation must be stated on your employment contract.
 The contract must be drafted by the employer as one document. It must be signed and dated by both the employer and employee and include:
 full names of both the employer and the employee
 whether the position is ‘permanent full-time’ or ‘fixed term full-time’
