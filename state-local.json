@@ -3,33 +3,33 @@
     "parl-bills": {
       "url": "https://parlinfo.aph.gov.au/parlInfo/feeds/rss.w3p;adv=yes;orderBy=date-eFirst;page=0;query=Dataset%3Abillhome%20Date%3AthisYear;resCount=200",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "last_changed": "2026-11-26T09:40+11:00"
     },
     "npl": {
       "url": "https://www.dewr.gov.au/international-skills-engagement/national-planning-level",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00"
     },
     "min-education": {
       "url": "https://ministers.dewr.gov.au/releases.xml?minister=6525",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-02T17:40+11:00"
     },
     "dewr-news": {
       "url": "https://www.dewr.gov.au/rss/newsroom.xml",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-11-24T11:40+11:00"
     },
     "teqsa-news": {
       "url": "https://www.teqsa.gov.au/about-us/news-and-events/latest-news",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-24T16:40+11:00",
       "unstable": 1
@@ -37,68 +37,32 @@
     "asqa-news": {
       "url": "https://www.asqa.gov.au/news-events/news",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
-      "last_changed": "2026-12-25T22:40+11:00",
+      "last_changed": "2026-12-26T08:40+11:00",
       "unstable": 2
     },
     "jsa-news": {
       "url": "https://www.jobsandskills.gov.au/news_rss",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-10T13:40+11:00"
     },
     "edu-international": {
       "url": "https://www.education.gov.au/international-education",
       "fail_count": 0,
-      "last_checked": "2026-12-26T07:40+11:00",
+      "last_checked": "2026-12-26T08:40+11:00",
       "baseline": "2026-10-16T14:10+11:00",
       "last_changed": "2026-12-23T02:40+11:00"
     }
   },
-  "pending_digest": [
-    {
-      "when": "2026-12-24T09:40+11:00",
-      "md": "### ⚪ ASQA news index updated with the removal of the December 2026 ASQA Update listing\n_ASQA – news (VET regulator)_\n\n**What changed**\n- The 'ASQA Update - December 2026' news item (published 21 December 2026) has been removed from the main news feed.\n- The tag 'Extended transitions' was removed from a listing.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261224-0940_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261224-0940_asqa-news.md"
-    },
-    {
-      "when": "2026-12-24T11:40+11:00",
-      "md": "### ⚪ ASQA news index updated to remove expired December 2026 portal shutdown notice and newsletter listing\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Removed notice regarding the planned shutdown of asqanet and tip-off portals between midday 24 December 2026 and 11:59pm 3 January 2027\n- Removed listing for the December 2026 edition of ASQA Update\n- Removed 'Extended transitions' tag from an existing entry\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261224-1140_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261224-1140_asqa-news.md"
-    },
-    {
-      "when": "2026-12-24T14:40+11:00",
-      "md": "### ⚪ ASQA news page has removed expired notices regarding the December 2026 portal shutdown and newsletter update\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Removed notice for the planned shutdown of the asqanet and tip-off portals (previously scheduled from midday 24 December 2026 to 11:59pm 3 January 2027).\n- Removed listing for the December 2026 ASQA Update newsletter.\n- Removed 'Extended transitions' tag from the listing.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261224-1440_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261224-1440_asqa-news.md"
-    },
-    {
-      "when": "2026-12-24T16:40+11:00",
-      "md": "### ⚪ TEQSA has published its Annual Report 2025-26 and removed a temporary notice regarding online services.\n_TEQSA – latest news (higher education regulator)_\n\n**What changed**\n- TEQSA published its Annual Report 2025-26 outlining progress in quality assurance for Australian higher education.\n- The temporary notice regarding a pause on TEQSA online services due to cyber threat precautionary measures has been removed.\n\n**Who it affects:** No one – administrative news update only.\n\n**What to do:** Nothing – for information.\n\n[Official page](https://www.teqsa.gov.au/about-us/news-and-events/latest-news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261224-1640_teqsa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261224-1640_teqsa-news.md"
-    },
-    {
-      "when": "2026-12-24T23:40+11:00",
-      "md": "### ⚪ ASQA news page updated to remove expired notices regarding the December 2026 portal shutdown and ASQA Update.\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Expired notice regarding planned asqanet and tip-off portal shutdown (midday 24 December 2026 to 11:59pm 3 January 2027) removed.\n- ASQA Update - December 2026 news listing removed.\n- Tag 'Extended transitions' removed from a news entry.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261224-2340_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261224-2340_asqa-news.md"
-    },
-    {
-      "when": "2026-12-25T06:40+11:00",
-      "md": "### ⚪ ASQA has removed past notices regarding the December 2026 holiday portal shutdown and the December 2026 ASQA Update from its news page.\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Removed notice for the planned shutdown of the asqanet and tip-off portals between midday 24 December 2026 and 11:59pm 3 January 2027.\n- Removed listing for the December 2026 ASQA Update newsletter.\n- Removed the 'Extended transitions' tag from a news listing.\n\n**Who it affects:** No one – wording or layout change only.\n\n**What to do:** Nothing – for information.\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261225-0640_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261225-0640_asqa-news.md"
-    },
-    {
-      "when": "2026-12-25T22:40+11:00",
-      "md": "### ⚪ ASQA has removed outdated news items regarding the December 2026 portal shutdown and December 2026 ASQA Update from its news feed.\n_ASQA – news (VET regulator)_\n\n**What changed**\n- Removed news notice regarding the planned shutdown of the asqanet and tip-off portals (midday 24 December 2026 to 11:59pm 3 January 2027).\n- Removed news listing for the ASQA Update - December 2026 edition.\n- Removed the 'Extended transitions' tag from provider news listings.\n\n**Who it affects:** No one – wording or layout change only\n\n**What to do:** Nothing – for information\n\n[Official page](https://www.asqa.gov.au/news-events/news) · [Exact wording changes](https://github.com/Rafidk9/immi-watch/blob/main/changes/2026-12/20261225-2240_asqa-news.md) · severity: **low**",
-      "record": "changes/2026-12/20261225-2240_asqa-news.md"
-    }
-  ],
+  "pending_digest": [],
   "last_run": {
-    "at": "2026-12-26T07:40+11:00",
+    "at": "2026-12-26T08:40+11:00",
     "checked": 8,
     "baseline": 0,
-    "changed": 0,
+    "changed": 1,
     "failed": 0,
     "skipped": 0
   }
